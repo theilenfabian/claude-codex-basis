@@ -1,6 +1,13 @@
 # Zusammenarbeit: Claude und Codex
 
-Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). Der Mensch, Fabian, entscheidet.
+Diese Datei gilt für Claude und Codex in dieser Vorlage und in daraus erstellten Projekt-Repositories. Fabian entscheidet.
+
+## Vorlage und Projekt strikt trennen
+- `claude-codex-basis` ist ausschließlich ein wiederverwendbares Template, kein laufendes Projekt.
+- Im Template bleibt `HANDOFF.md` dauerhaft leer bis auf die Überschriften. Keine Aufgaben, Statusmeldungen, PR-Nummern, Commits oder Nutzungslimits dort eintragen – auch nicht nach Änderungen oder Merges am Template.
+- Erst in einem aus der Vorlage erstellten Projekt-Repository wird `HANDOFF.md` beim ersten Projektauftrag mit tatsächlichem Projektziel, Zuständigkeit und Aufgabenstand befüllt und danach fortgeschrieben.
+- Projektbezogene Inhalte und Übergaben gehören ausschließlich in das jeweilige Projekt-Repository, nicht zurück in die Vorlage.
+- Die folgenden Regeln zur Aufgabenverteilung und Übergabe gelten für aktive Projekt-Repositories; die übrigen allgemeinen Arbeits- und Freigaberegeln gelten auch bei der Pflege des Templates.
 
 ## Grundregeln
 - Jede neue Sitzung beginnt damit, AGENTS.md und HANDOFF.md zu lesen. Fabian muss das nicht extra sagen.
@@ -15,14 +22,14 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 ## Aufgabenteilung
 - Jede Aufgabe hat zu jedem Zeitpunkt genau einen Bearbeiter, entweder Claude oder Codex.
 - Nicht gleichzeitig an denselben Dateien arbeiten.
-- Wer gerade arbeitet, trägt das in HANDOFF.md ein (Datei anlegen, falls sie fehlt).
+- Im aktiven Projekt trägt der zuständige Bearbeiter die Aufgabe in HANDOFF.md ein und ergänzt beim ersten Auftrag die leeren Abschnitte. Im Template bleibt HANDOFF.md unverändert.
 
 ## Übergabe
-- Am Ende einer Arbeitsrunde HANDOFF.md aktualisieren: Was ist erledigt, was offen, was als Nächstes, bekannte Probleme.
+- Am Ende einer Arbeitsrunde im aktiven Projekt HANDOFF.md aktualisieren: Was ist erledigt, was offen, was als Nächstes, bekannte Probleme. Bei Arbeiten am Template keine Projektdaten in HANDOFF.md eintragen.
 - Wer weitermacht, liest zuerst HANDOFF.md.
 - Übergaben nennen Aufgabe, Bearbeiter, Branch, geänderte Dateien, Testergebnisse, nicht ausgeführte Prüfungen und nächsten Schritt.
 - Relevante Entscheidungen und gescheiterte Lösungsversuche kurz dokumentieren.
-- Nach einem Merge oder einer Freigabe den Eintrag in HANDOFF.md sofort auf den tatsächlichen Stand bringen: "Vorschlag" im Titel durch "abgeschlossen" ersetzen, PR-Nummer und Commit eintragen, "Offen" und "Nächster Schritt" aktualisieren. Erledigte Punkte dürfen nicht als offen stehen bleiben. Vor dem Abschluss einer Runde prüfen, ob HANDOFF.md dazu passt.
+- Im aktiven Projekt nach einem Merge oder einer Freigabe HANDOFF.md auf den tatsächlichen Stand bringen: Status aktualisieren, PR-Nummer und Commit eintragen sowie offene Punkte und nächsten Schritt korrigieren. Erledigtes nicht als offen stehen lassen. Für das Template gilt stattdessen: HANDOFF.md bleibt eine leere Struktur; Änderungen sind über Git und Pull Requests nachvollziehbar.
 
 ## Änderungen
 - Eigener Branch pro Aufgabe, kleine Commits mit klarer Nachricht.
