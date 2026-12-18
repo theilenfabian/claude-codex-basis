@@ -31,7 +31,7 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 - Fehlende Tests, bekannte Fehler und Risiken ausdrücklich dokumentieren; Ungeprüftes nicht als geprüft ausgeben.
 
 ## Nutzungslimits und Aufgabenverteilung
-- Vor jeder größeren Aufgabe Fabian nach den verbleibenden Nutzungslimits von Claude und ChatGPT fragen, auch wenn er nicht daran denkt. Die Antwort bei der Verteilung berücksichtigen.
+- Bei Bedarf oder vor jeder größeren Aufgabe Fabian nach den verbleibenden Nutzungslimits von Claude und ChatGPT fragen, auch wenn er nicht daran denkt. Die Antwort bei der Verteilung berücksichtigen.
 - Aufgaben nach fachlicher Eignung, geschätztem Aufwand und verfügbarer Restkapazität verteilen; ausreichend Reserve für Rückfragen, Tests und Fehlerbehebung lassen.
 - Nutzungslimits der normalen Apps nicht als automatisch auslesbar voraussetzen. Unbekannte Werte nicht schätzen oder als geprüft darstellen.
 - Unnötige KI-Aufrufe, doppelte Analysen und wiederholte gescheiterte Versuche vermeiden.
