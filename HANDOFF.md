@@ -13,7 +13,7 @@
 - **Aufgabe:** Überarbeitung allgemeiner Programmierregeln
 - **Bearbeiter:** Codex (Arbeitsrunde abgeschlossen)
 - **Branch:** codex/programming-rules-2026-12-18
-- **Status:** Vorschlag im Branch; Freigabe und Merge in main offen
+- **Status:** abgeschlossen; von Fabian freigegeben, PR #5 in main gemergt (3c1ea66c706c9485987acf0cab2832162a4a13ff)
 
 ## Erledigt
 - PROGRAMMIERREGELN.md um Einfachheit, Modularität, Sicherheit, Kompatibilität und ehrliche Prüfnachweise ergänzt.
@@ -22,17 +22,17 @@
 ## Geänderte Dateien
 - PROGRAMMIERREGELN.md
 - HANDOFF.md
+- AGENTS.md
 
 ## Prüfung
 - Testergebnisse: Dokumentationsänderungen; kein ausführbarer Code betroffen.
-- Nicht ausgeführte Prüfungen: Keine Softwaretests; Freigabe und Merge stehen aus.
+- Nicht ausgeführte Prüfungen: Keine Softwaretests, da nur Dokumentation geändert wurde.
 
 ## Offene Punkte / Risiken
-- Neue Programmierregeln sind ausdrücklich noch nicht freigegeben und nicht verbindlich.
-- AGENTS.md verweist noch nicht auf die neue Regeldatei; nach Freigabe ergänzen.
+- Keine bekannten offenen Punkte dieser Arbeitsrunde.
 
 ## Nächster Schritt
-- Fabian um inhaltliche Freigabe und gesonderte Zustimmung zum Merge bitten; danach AGENTS.md-Verweis ergänzen und HANDOFF.md aktualisieren.
+- Bei der nächsten Programmieraufgabe AGENTS.md, HANDOFF.md und PROGRAMMIERREGELN.md lesen.
 
 ## Bekannte Nutzungslimits
 - Claude: (bei Bedarf von Fabian erfragen)
