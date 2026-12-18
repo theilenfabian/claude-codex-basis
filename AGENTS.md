@@ -28,3 +28,10 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 ## Abschlusskriterien
 - Eine Aufgabe gilt nur als fertig, wenn vereinbarte Anforderungen erfüllt und passende Prüfungen erfolgreich sind.
 - Fehlende Tests, bekannte Fehler und Risiken ausdrücklich dokumentieren; Ungeprüftes nicht als geprüft ausgeben.
+
+## Nutzungslimits und Aufgabenverteilung
+- Vor größeren Aufgaben die bekannten verbleibenden Nutzungslimits von Claude und ChatGPT berücksichtigen.
+- Aufgaben nach fachlicher Eignung, geschätztem Aufwand und verfügbarer Restkapazität verteilen; ausreichend Reserve für Rückfragen, Tests und Fehlerbehebung lassen.
+- Nutzungslimits der normalen Apps nicht als automatisch auslesbar voraussetzen. Wenn aktuelle Werte fehlen, Fabian bei Bedarf danach fragen; unbekannte Werte nicht schätzen oder als geprüft darstellen.
+- Unnötige KI-Aufrufe, doppelte Analysen und wiederholte gescheiterte Versuche vermeiden.
+- Diese Regel ändert weder die Zuständigkeit pro Aufgabe noch die Freigabepflicht für Änderungen an main.
