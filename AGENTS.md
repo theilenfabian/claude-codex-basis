@@ -18,7 +18,13 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 ## Übergabe
 - Am Ende einer Arbeitsrunde HANDOFF.md aktualisieren: Was ist erledigt, was offen, was als Nächstes, bekannte Probleme.
 - Wer weitermacht, liest zuerst HANDOFF.md.
+- Übergaben nennen Aufgabe, Bearbeiter, Branch, geänderte Dateien, Testergebnisse, nicht ausgeführte Prüfungen und nächsten Schritt.
+- Relevante Entscheidungen und gescheiterte Lösungsversuche kurz dokumentieren.
 
 ## Änderungen
 - Eigener Branch pro Aufgabe, kleine Commits mit klarer Nachricht.
 - Nichts in main mergen, ohne dass Fabian zugestimmt hat.
+
+## Abschlusskriterien
+- Eine Aufgabe gilt nur als fertig, wenn vereinbarte Anforderungen erfüllt und passende Prüfungen erfolgreich sind.
+- Fehlende Tests, bekannte Fehler und Risiken ausdrücklich dokumentieren; Ungeprüftes nicht als geprüft ausgeben.
