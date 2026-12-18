@@ -20,17 +20,22 @@ Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und a
 - Sprach- und Projektkonventionen sowie vorhandene Schnittstellen beachten.
 - Bestehendes Verhalten, Datenformate und Kompatibilität schützen; beabsichtigte Änderungen ausdrücklich benennen.
 - Fehler angemessen behandeln und diagnostizierbar machen; keine stillschweigende Unterdrückung.
+- Leistungsengpässe vor der Optimierung messen und die Wirkung anschließend unter vergleichbaren Bedingungen prüfen.
+- Ressourcen wie Dateien, Verbindungen und manuell verwalteten Speicher auch bei Fehlern und Abbrüchen zuverlässig freigeben.
 - Tote Code-Reste und unnötig auskommentierten Code vermeiden.
 
 ## Sicherheit
 - Eingaben an Vertrauensgrenzen validieren; Ausgaben und Berechtigungen kontextgerecht absichern.
+- Personenbezogene und andere sensible Daten nur im erforderlichen Umfang verarbeiten und vor unbefugtem Zugriff schützen. Auch in Logs auf Datensparsamkeit achten.
 - Keine Passwörter, Tokens oder sonstige Geheimnisse in Quellcode, Logs oder Commits speichern.
 - Abhängigkeiten bewusst wählen und bekannte Sicherheitsrisiken berücksichtigen.
 
 ## Tests und Überprüfung
+- Fachlogik so gestalten, dass sie sich unabhängig von externen Diensten und Datenbanken testen lässt.
 - Wichtige Logik und kritische Pfade mit geeigneten automatisierten Tests absichern.
 - Fehler möglichst zuerst reproduzieren und anschließend einen Regressionstest ergänzen. Ist ein automatisierter Test unverhältnismäßig oder technisch nicht möglich, die alternative Prüfung und den Grund dokumentieren.
 - Relevante Tests, Linter und Builds soweit verfügbar tatsächlich ausführen; niemals Ergebnisse erfinden. Nicht ausgeführte Prüfungen und Restrisiken offen nennen.
+- Bei Pull Requests nach Möglichkeit automatisch die Formatierung prüfen, Linter ausführen und Tests starten.
 - Änderungen auf unbeabsichtigte Auswirkungen prüfen; bei risikoreichen Änderungen zusätzlich Review einplanen.
 
 ## Änderungen und Pflege
