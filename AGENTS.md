@@ -3,6 +3,7 @@
 Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). Der Mensch, Fabian, entscheidet.
 
 ## Grundregeln
+- Jede neue Sitzung beginnt damit, AGENTS.md und HANDOFF.md zu lesen. Fabian muss das nicht extra sagen.
 - Antworten auf Deutsch, kurz und klar.
 - Kleine, testbare Schritte. Nach jedem Schritt kurz sagen, was geändert wurde und wie man es prüft.
 - Bei Unklarheit nachfragen, nicht raten.
