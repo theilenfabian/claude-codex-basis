@@ -13,6 +13,7 @@ Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und a
 - Parameterlisten übersichtlich halten; bei Bedarf passende Datenstrukturen nutzen.
 - Programmierparadigmen passend zu Sprache, Aufgabe und bestehender Architektur wählen: objektorientierte Programmierung (OOP) gezielt einsetzen, wenn Klassen und Objekte klare Verantwortlichkeiten und Wartbarkeit fördern; OOP nicht pauschal erzwingen.
 - Bei objektorientiertem Design Komposition gegenüber komplexer Vererbung bevorzugen, sofern sie die Lösung verständlicher und flexibler macht. Unnötige Klassen, Hierarchien und Abstraktionen vermeiden.
+- Architekturentscheidungen daran messen, wie einfach typische Änderungen, Erweiterungen und Fehlerkorrekturen bleiben. Unnötige Abhängigkeiten, tiefe Vererbungshierarchien und übermäßige Abstraktionen vermeiden. Bestehende Strukturen nur bei nachvollziehbarem Nutzen umbauen.
 
 ## Codequalität und Kompatibilität
 - Sprach- und Projektkonventionen sowie vorhandene Schnittstellen beachten.
