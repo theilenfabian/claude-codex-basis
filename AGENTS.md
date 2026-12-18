@@ -21,6 +21,7 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 - Wer weitermacht, liest zuerst HANDOFF.md.
 - Übergaben nennen Aufgabe, Bearbeiter, Branch, geänderte Dateien, Testergebnisse, nicht ausgeführte Prüfungen und nächsten Schritt.
 - Relevante Entscheidungen und gescheiterte Lösungsversuche kurz dokumentieren.
+- Nach einem Merge oder einer Freigabe den Eintrag in HANDOFF.md sofort auf den tatsächlichen Stand bringen: "Vorschlag" im Titel durch "abgeschlossen" ersetzen, PR-Nummer und Commit eintragen, "Offen" und "Nächster Schritt" aktualisieren. Erledigte Punkte dürfen nicht als offen stehen bleiben. Vor dem Abschluss einer Runde prüfen, ob HANDOFF.md dazu passt.
 
 ## Änderungen
 - Eigener Branch pro Aufgabe, kleine Commits mit klarer Nachricht.
