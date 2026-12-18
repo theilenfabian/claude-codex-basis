@@ -10,8 +10,6 @@
 
 **Pull Request:** #1, erfolgreich gemergt (`14c0fab96fbf0f9fdd0ce36ef85d35cf8cbc75c9`)
 
-**Pull Request:** #1, erfolgreich gemergt (`14c0fab96fbf0f9fdd0ce36ef85d35cf8cbc75c9`)
-
 ## Erledigt
 - Vorhandene Regeln in `AGENTS.md` geprüft.
 - Eigenen Branch angelegt.
