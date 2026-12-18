@@ -5,6 +5,7 @@ Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und a
 ## Verständlichkeit und Benennung
 - Aussagekräftige, konsistente Namen verwenden; kryptische Abkürzungen vermeiden.
 - Code so schreiben, dass seine Absicht verständlich ist. Kommentare erklären vor allem Gründe und nicht offensichtliche Entscheidungen.
+- Bei Änderungen am Code betroffene Kommentare prüfen und bei Bedarf aktualisieren oder entfernen, damit sie das tatsächliche Verhalten korrekt beschreiben und nicht veralten.
 
 ## Einfachheit und Struktur
 - Die einfachste ausreichend robuste Lösung bevorzugen (KISS); keine Funktionen oder Architektur auf Vorrat entwickeln (YAGNI).
