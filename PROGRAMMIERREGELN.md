@@ -1,30 +1,35 @@
 # Programmierregeln
 
-Allgemeine Regeln für alle Projekte. Vorschlag, noch nicht freigegeben.
+Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und andere Mitwirkende, von Fabian am 18.12.2026 freigegeben. Projektspezifische Konventionen ergänzen diese Regeln.
 
-## Benennung
-- Namen sagen, was etwas tut oder enthält. Gute Namen ersetzen Kommentare.
-- Keine kryptischen Abkürzungen.
+## Verständlichkeit und Benennung
+- Aussagekräftige, konsistente Namen verwenden; kryptische Abkürzungen vermeiden.
+- Code so schreiben, dass seine Absicht verständlich ist. Kommentare erklären vor allem Gründe und nicht offensichtliche Entscheidungen.
 
-## Funktionen
-- Kleine Funktionen, die genau eine Aufgabe erledigen.
-- Wiederkehrende Logik in eine Funktion auslagern.
-- Wenige Parameter; bei vielen eine Struktur oder ein Objekt verwenden.
+## Einfachheit und Struktur
+- Die einfachste ausreichend robuste Lösung bevorzugen (KISS); keine Funktionen oder Architektur auf Vorrat entwickeln (YAGNI).
+- Funktionen und Module nach klaren Verantwortlichkeiten aufteilen, ohne künstlich zu zerstückeln; Abhängigkeiten möglichst gering halten.
+- Wiederholte Logik bei erkennbarem Nutzen zusammenfassen (DRY), aber keine voreiligen oder schwer verständlichen Abstraktionen erzwingen.
+- Parameterlisten übersichtlich halten; bei Bedarf passende Datenstrukturen nutzen.
 
-## Code-Qualität
-- Konventionen der Sprache und des Projekts befolgen.
-- Komplexität so gering wie möglich halten: einfachster Code, der die Aufgabe löst.
-- Keine toten Code-Reste, auskommentierter Code gehört nicht ins Repository.
-- Fehler bewusst behandeln, nicht stillschweigend ignorieren.
+## Codequalität und Kompatibilität
+- Sprach- und Projektkonventionen sowie vorhandene Schnittstellen beachten.
+- Bestehendes Verhalten, Datenformate und Kompatibilität schützen; beabsichtigte Änderungen ausdrücklich benennen.
+- Fehler angemessen behandeln und diagnostizierbar machen; keine stillschweigende Unterdrückung.
+- Tote Code-Reste und unnötig auskommentierten Code vermeiden.
 
-## Tests
-- Wichtige Logik mit automatisierten Tests absichern.
-- Ein Fehler wird zuerst durch einen Test reproduziert, dann behoben.
+## Sicherheit
+- Eingaben an Vertrauensgrenzen validieren; Ausgaben und Berechtigungen kontextgerecht absichern.
+- Keine Passwörter, Tokens oder sonstige Geheimnisse in Quellcode, Logs oder Commits speichern.
+- Abhängigkeiten bewusst wählen und bekannte Sicherheitsrisiken berücksichtigen.
 
-## Änderungen
-- Kleine Commits mit klarer Nachricht, eine Änderung pro Commit.
-- Pfadfinderregel: Code immer etwas sauberer hinterlassen, als man ihn vorgefunden hat.
-- Nur ändern, was zur Aufgabe gehört.
+## Tests und Überprüfung
+- Wichtige Logik und kritische Pfade mit geeigneten automatisierten Tests absichern.
+- Fehler möglichst zuerst reproduzieren und anschließend einen Regressionstest ergänzen. Ist ein automatisierter Test unverhältnismäßig oder technisch nicht möglich, die alternative Prüfung und den Grund dokumentieren.
+- Relevante Tests, Linter und Builds soweit verfügbar tatsächlich ausführen; niemals Ergebnisse erfinden. Nicht ausgeführte Prüfungen und Restrisiken offen nennen.
+- Änderungen auf unbeabsichtigte Auswirkungen prüfen; bei risikoreichen Änderungen zusätzlich Review einplanen.
 
-## Prüfung vor Abschluss
-- Tests ausführen und Ergebnis nennen. Was nicht geprüft wurde, ausdrücklich sagen.
+## Änderungen und Pflege
+- Nur das für die Aufgabe Nötige ändern; kleine, nachvollziehbare Commits mit klaren Nachrichten bevorzugen.
+- Code im berührten Bereich bei vertretbarem Aufwand verbessern (Pfadfinderregel), aber keine sachfremden Refactorings einschieben.
+- Vor Abschluss kurz dokumentieren, was geändert und wie es überprüft wurde.
