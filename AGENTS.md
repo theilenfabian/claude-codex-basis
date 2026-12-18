@@ -36,3 +36,12 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 - Nutzungslimits der normalen Apps nicht als automatisch auslesbar voraussetzen. Unbekannte Werte nicht schätzen oder als geprüft darstellen.
 - Unnötige KI-Aufrufe, doppelte Analysen und wiederholte gescheiterte Versuche vermeiden.
 - Diese Regel ändert weder die Zuständigkeit pro Aufgabe noch die Freigabepflicht für Änderungen an main.
+
+## Allgemeine Auswahlregeln: Claude oder Codex
+- Für klar definierte Implementierungs-, Test-, Debugging- und Code-Review-Aufgaben tendenziell Codex wählen.
+- Für offene Konzeptarbeit, komplexe Zusammenhänge, Planung und Formulierungen tendenziell Claude wählen.
+- Das sind Faustregeln, keine festen Leistungsurteile; Aufgabe und aktuelle Fähigkeiten entscheiden.
+- Bei Überschneidungen nach Möglichkeit denselben kleinen Testauftrag vergleichen: Ergebnisqualität, Nachvollziehbarkeit, Aufwand und Limitverbrauch.
+- Ergebnisse und Tests unabhängig vom Bearbeiter prüfen; ungeprüfte Behauptungen nicht übernehmen.
+- Vor einem neuen Projekt bzw. größeren Auftrag zunächst anhand dieser Regeln abstimmen, welcher Assistent welche Teilaufgaben übernimmt. Beide berücksichtigen den vorhandenen HANDOFF-Stand, bekannte Limits und Reserven. Eine direkte Kommunikation zwischen den KI-Apps nicht voraussetzen: Vorschläge und Entscheidungen über Repository/HANDOFF.md austauschen; Fabian entscheidet bei Konflikten und gibt die Verteilung frei.
+- Nach Abstimmung eindeutige Zuständigkeiten und Dateibereiche dokumentieren; keine parallele Bearbeitung derselben Dateien.
