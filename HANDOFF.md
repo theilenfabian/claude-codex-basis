@@ -33,3 +33,12 @@
 ## Nächster Schritt
 - Bei der nächsten Aufgabe Zuständigkeit und Branch neu festlegen.
 - Bei der nächsten Aufgabe die Felder oben mit dem tatsächlichen Stand ersetzen; Testergebnisse und nicht ausgeführte Prüfungen getrennt nennen.
+
+## Letzte Arbeitsrunde: Nutzungslimits
+- **Bearbeiter:** ChatGPT
+- **Branch:** `main` (direkte Änderung von Fabian freigegeben)
+- **Änderung:** `AGENTS.md` um Regeln zur Aufgabenverteilung nach Eignung, Aufwand und bekannten Restlimits ergänzt; Reserve und manuelle Abfrage unbekannter Limits festgelegt.
+- **Commit:** `61ab57d46a34bbe0a267f9e0984c4c4a9c034df0`
+- **Prüfung:** GitHub hat den Commit bestätigt; keine Programmdateien geändert, daher keine Laufzeittests.
+- **Offen:** Tatsächliche Restlimits sind nicht automatisch verfügbar und müssen bei Bedarf von Fabian mitgeteilt werden.
+- **Nächster Schritt:** Bei der nächsten größeren Aufgabe verfügbare Limits erfragen und Zuständigkeit festlegen.
