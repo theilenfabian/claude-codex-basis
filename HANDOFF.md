@@ -2,6 +2,8 @@
 
 > Diese Datei hält den gemeinsamen Arbeitsstand fest. Vor jeder Bearbeitung AGENTS.md und diese Datei lesen. Nur der zuständige Bearbeiter aktualisiert den Status seiner Aufgabe.
 
+**Zuständig: frei** (mögliche Werte: frei, Claude, Codex; wer anfängt, trägt sich hier ein, wer fertig ist, setzt auf frei)
+
 ## Aktuelle Aufgabe
 - **Aufgabe:** Gemeinsame Übergaberegeln vorbereiten
 - **Bearbeiter:** ChatGPT
