@@ -4,6 +4,7 @@ Diese Datei gilt für alle KI-Assistenten in diesem Repository (Codex, Claude). 
 
 ## Grundregeln
 - Jede neue Sitzung beginnt damit, AGENTS.md und HANDOFF.md zu lesen. Fabian muss das nicht extra sagen.
+- Bei Programmieraufgaben zusätzlich PROGRAMMIERREGELN.md lesen und die dort festgelegten projektübergreifenden Qualitätsregeln beachten.
 - Antworten auf Deutsch, kurz und klar.
 - Kleine, testbare Schritte. Nach jedem Schritt kurz sagen, was geändert wurde und wie man es prüft.
 - Bei Unklarheit nachfragen, nicht raten.
