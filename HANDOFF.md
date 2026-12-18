@@ -42,3 +42,12 @@
 - **Prüfung:** GitHub hat den Commit bestätigt; keine Programmdateien geändert, daher keine Laufzeittests.
 - **Offen:** Tatsächliche Restlimits sind nicht automatisch verfügbar und müssen bei Bedarf von Fabian mitgeteilt werden.
 - **Nächster Schritt:** Bei der nächsten größeren Aufgabe verfügbare Limits erfragen und Zuständigkeit festlegen.
+
+## Arbeitsrunde 18.12.2026: allgemeine Auswahl und Abstimmung (Vorschlag)
+- **Bearbeiter:** ChatGPT
+- **Branch:** `docs/general-claude-codex-coordination`
+- **Aufgabe:** Projektunabhängige Faustregeln für Claude/Codex und Abstimmung vor neuen Projekten festhalten.
+- **Geändert:** `AGENTS.md` um Aufgabeneignung, Vergleichstests, Qualitätskontrolle, koordinierte Zuteilung und Nutzerentscheidung ergänzt.
+- **Prüfung:** Dokumentationsinhalt geprüft; keine Laufzeittests erforderlich.
+- **Offen:** Freigabe/Merge nach `main` durch Fabian; keine automatische direkte Kommunikation zwischen den Apps vorausgesetzt.
+- **Nächster Schritt:** Pull Request prüfen, bei Zustimmung mergen; bei neuen Projekten anhand der Regeln Zuständigkeiten festlegen.
