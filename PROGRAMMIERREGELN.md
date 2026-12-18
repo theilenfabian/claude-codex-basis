@@ -1,6 +1,6 @@
 # Programmierregeln
 
-Projektübergreifende Qualitätsleitlinien für Claude, Codex und andere Mitwirkende. Vorschlag zur Freigabe durch Fabian; bis dahin nicht verbindlich. Projektspezifische Konventionen ergänzen diese Regeln.
+Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und andere Mitwirkende, von Fabian am 18.12.2026 freigegeben. Projektspezifische Konventionen ergänzen diese Regeln.
 
 ## Verständlichkeit und Benennung
 - Aussagekräftige, konsistente Namen verwenden; kryptische Abkürzungen vermeiden.
