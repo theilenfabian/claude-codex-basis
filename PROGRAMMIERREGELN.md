@@ -11,6 +11,8 @@ Verbindliche projektübergreifende Qualitätsleitlinien für Claude, Codex und a
 - Funktionen und Module nach klaren Verantwortlichkeiten aufteilen, ohne künstlich zu zerstückeln; Abhängigkeiten möglichst gering halten.
 - Wiederholte Logik bei erkennbarem Nutzen zusammenfassen (DRY), aber keine voreiligen oder schwer verständlichen Abstraktionen erzwingen.
 - Parameterlisten übersichtlich halten; bei Bedarf passende Datenstrukturen nutzen.
+- Programmierparadigmen passend zu Sprache, Aufgabe und bestehender Architektur wählen: objektorientierte Programmierung (OOP) gezielt einsetzen, wenn Klassen und Objekte klare Verantwortlichkeiten und Wartbarkeit fördern; OOP nicht pauschal erzwingen.
+- Bei objektorientiertem Design Komposition gegenüber komplexer Vererbung bevorzugen, sofern sie die Lösung verständlicher und flexibler macht. Unnötige Klassen, Hierarchien und Abstraktionen vermeiden.
 
 ## Codequalität und Kompatibilität
 - Sprach- und Projektkonventionen sowie vorhandene Schnittstellen beachten.
